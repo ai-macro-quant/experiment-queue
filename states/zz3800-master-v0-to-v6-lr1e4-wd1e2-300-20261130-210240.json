@@ -1,5 +1,8 @@
 {
   "task_id": "zz3800-master-v0-to-v6-lr1e4-wd1e2-300-20261130-210240",
-  "status": "queued",
-  "updated_at": "2026-11-30T13:15:09+00:00"
+  "status": "running",
+  "worker": "desktop-dcm9hbn-attention",
+  "claimed_at": "2026-11-30T14:13:05+00:00",
+  "claim_commit": "3a3607507f38199a39ef97a3b9907ad8e6b2c22e",
+  "updated_at": "2026-11-30T14:13:09+00:00"
 }
