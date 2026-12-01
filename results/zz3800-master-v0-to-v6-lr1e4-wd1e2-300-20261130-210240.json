@@ -1,0 +1,195 @@
+{
+  "task_id": "zz3800-master-v0-to-v6-lr1e4-wd1e2-300-20261130-210240",
+  "tag": "result-zz3800-master-v0-to-v6-lr1e4-wd1e2-300-20261130-210240",
+  "archive_sha256": "b5a4f6500d0b3819419f2862dd8032b39607e8e64fe1461fcb28dfe39196e7ef",
+  "assets": [
+    "results-zz3800-master-v0-to-v6-lr1e4-wd1e2-300-20261130-210240.zip"
+  ],
+  "manifest": {
+    "task_id": "zz3800-master-v0-to-v6-lr1e4-wd1e2-300-20261130-210240",
+    "worker": "desktop-dcm9hbn-attention",
+    "command": [
+      "{python}",
+      "-u",
+      "src/train_master_3800_versions.py",
+      "--data-config",
+      "database_config_3800.json",
+      "--epochs",
+      "300",
+      "--no-early-stopping",
+      "--learning-rate",
+      "0.0001",
+      "--weight-decay",
+      "0.01",
+      "--warmup-epochs",
+      "5",
+      "--dropout",
+      "0.1",
+      "--seed",
+      "42",
+      "--lr-scheduler",
+      "none",
+      "--env-file",
+      "{env_file}",
+      "--output",
+      "{output_dir}/run",
+      "--fail-fast"
+    ],
+    "source_package_sha256": "cb5231a2ebfbc716107c936284da132c02977987e5719c53c57e25b14fc866d6",
+    "exit_code": 4294967295,
+    "started_at": "2026-11-30T14:13:45+00:00",
+    "finished_at": "2026-12-01T08:09:37+00:00",
+    "latest_output_mtime": "2026-12-01T08:24:16+00:00",
+    "files": [
+      {
+        "path": "run/.sweep.lock",
+        "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "size": 1
+      },
+      {
+        "path": "run/best_validation.json",
+        "sha256": "abdfbffecbe18ed94df9829819e596ee285b52a94aa108514452a9121721c789",
+        "size": 6
+      },
+      {
+        "path": "run/data_config.json",
+        "sha256": "b1646e0768718c655aa85bd3be8a3ab3842e05e55fcc448680cb85a82a89eba6",
+        "size": 2728
+      },
+      {
+        "path": "run/dataset_snapshot.json",
+        "sha256": "5067f51691f5ee09e60f636baaaa4561190627e421f6d95ebd282cda4c1a5ed8",
+        "size": 2108
+      },
+      {
+        "path": "run/plan.json",
+        "sha256": "4d971f4e39e21808d5649d89572d3c8daa4c12b206498a8a137f10545a6d7fe5",
+        "size": 17994
+      },
+      {
+        "path": "run/summary.csv",
+        "sha256": "94eac315c4e34e4064148914ca9d85588ed1254db13881c5b98fe95e02d571ef",
+        "size": 446
+      },
+      {
+        "path": "run/summary.md",
+        "sha256": "a781b7458b9f2c0cfcf0961ff7a5654486ee6eb331ced9e05747efafd09928b2",
+        "size": 841
+      },
+      {
+        "path": "run/sweep.log",
+        "sha256": "bb69e6e470d7f4eb230c4dbcf889c4b75f45e8bfd8496efe8c0473a4956da10d",
+        "size": 307682
+      },
+      {
+        "path": "run/trials/V0_MASTER/attempt_001/best.pt",
+        "sha256": "15084e73f568de5ffe52e8078ef0e29e84716589f24ef9a612b824fd54a2e5f0",
+        "size": 41193
+      },
+      {
+        "path": "run/trials/V0_MASTER/attempt_001/config.json",
+        "sha256": "4b0de25fe1d2eba0987c2861028c55a741db571d6b2cd6bd0f4a7fa67277cb55",
+        "size": 4366
+      },
+      {
+        "path": "run/trials/V0_MASTER/attempt_001/epoch_ic.png",
+        "sha256": "d79b9b7ad37ac208ddd51248603884cb8c1c9122a18126d45738ea71a724f343",
+        "size": 72883
+      },
+      {
+        "path": "run/trials/V0_MASTER/attempt_001/epoch_metrics.csv",
+        "sha256": "f5592e968794050cd0b22cba1361e5dbe49a601b9d89bf46da0059bdc47c721c",
+        "size": 2021
+      },
+      {
+        "path": "run/trials/V0_MASTER/attempt_001/history.json",
+        "sha256": "42d5bca065ce4e5be8d44926e3cbe75084a7906818c2624cb56a0223a1853057",
+        "size": 8233
+      },
+      {
+        "path": "run/trials/V0_MASTER/state.json",
+        "sha256": "c7891122ea3dbc86d119d09912c424c2ecd2bb68bbfcd80afbeef71c20875926",
+        "size": 58
+      },
+      {
+        "path": "training.log",
+        "sha256": "d09073be42da5e4c89b2973bbeb37160a3e65efea409ad941494844f38d42c58",
+        "size": 307990
+      }
+    ],
+    "missing_required_patterns": [
+      "run/trials/V0_MASTER/attempt_*/last.pt",
+      "run/trials/V0_MASTER/attempt_*/metrics.json",
+      "run/trials/V0_MASTER/attempt_*/full_cumulative_ic_rankic.png",
+      "run/trials/V0_MASTER/attempt_*/train_daily_metrics.csv",
+      "run/trials/V0_MASTER/attempt_*/valid_daily_metrics.csv",
+      "run/trials/V0_MASTER/attempt_*/test_daily_metrics.csv",
+      "run/trials/V1_MASTER/attempt_*/best.pt",
+      "run/trials/V1_MASTER/attempt_*/last.pt",
+      "run/trials/V1_MASTER/attempt_*/config.json",
+      "run/trials/V1_MASTER/attempt_*/metrics.json",
+      "run/trials/V1_MASTER/attempt_*/history.json",
+      "run/trials/V1_MASTER/attempt_*/epoch_metrics.csv",
+      "run/trials/V1_MASTER/attempt_*/epoch_ic.png",
+      "run/trials/V1_MASTER/attempt_*/full_cumulative_ic_rankic.png",
+      "run/trials/V1_MASTER/attempt_*/train_daily_metrics.csv",
+      "run/trials/V1_MASTER/attempt_*/valid_daily_metrics.csv",
+      "run/trials/V1_MASTER/attempt_*/test_daily_metrics.csv",
+      "run/trials/V2_MASTER/attempt_*/best.pt",
+      "run/trials/V2_MASTER/attempt_*/last.pt",
+      "run/trials/V2_MASTER/attempt_*/config.json",
+      "run/trials/V2_MASTER/attempt_*/metrics.json",
+      "run/trials/V2_MASTER/attempt_*/history.json",
+      "run/trials/V2_MASTER/attempt_*/epoch_metrics.csv",
+      "run/trials/V2_MASTER/attempt_*/epoch_ic.png",
+      "run/trials/V2_MASTER/attempt_*/full_cumulative_ic_rankic.png",
+      "run/trials/V2_MASTER/attempt_*/train_daily_metrics.csv",
+      "run/trials/V2_MASTER/attempt_*/valid_daily_metrics.csv",
+      "run/trials/V2_MASTER/attempt_*/test_daily_metrics.csv",
+      "run/trials/V3_MASTER/attempt_*/best.pt",
+      "run/trials/V3_MASTER/attempt_*/last.pt",
+      "run/trials/V3_MASTER/attempt_*/config.json",
+      "run/trials/V3_MASTER/attempt_*/metrics.json",
+      "run/trials/V3_MASTER/attempt_*/history.json",
+      "run/trials/V3_MASTER/attempt_*/epoch_metrics.csv",
+      "run/trials/V3_MASTER/attempt_*/epoch_ic.png",
+      "run/trials/V3_MASTER/attempt_*/full_cumulative_ic_rankic.png",
+      "run/trials/V3_MASTER/attempt_*/train_daily_metrics.csv",
+      "run/trials/V3_MASTER/attempt_*/valid_daily_metrics.csv",
+      "run/trials/V3_MASTER/attempt_*/test_daily_metrics.csv",
+      "run/trials/V4_MASTER/attempt_*/best.pt",
+      "run/trials/V4_MASTER/attempt_*/last.pt",
+      "run/trials/V4_MASTER/attempt_*/config.json",
+      "run/trials/V4_MASTER/attempt_*/metrics.json",
+      "run/trials/V4_MASTER/attempt_*/history.json",
+      "run/trials/V4_MASTER/attempt_*/epoch_metrics.csv",
+      "run/trials/V4_MASTER/attempt_*/epoch_ic.png",
+      "run/trials/V4_MASTER/attempt_*/full_cumulative_ic_rankic.png",
+      "run/trials/V4_MASTER/attempt_*/train_daily_metrics.csv",
+      "run/trials/V4_MASTER/attempt_*/valid_daily_metrics.csv",
+      "run/trials/V4_MASTER/attempt_*/test_daily_metrics.csv",
+      "run/trials/V5_MASTER/attempt_*/best.pt",
+      "run/trials/V5_MASTER/attempt_*/last.pt",
+      "run/trials/V5_MASTER/attempt_*/config.json",
+      "run/trials/V5_MASTER/attempt_*/metrics.json",
+      "run/trials/V5_MASTER/attempt_*/history.json",
+      "run/trials/V5_MASTER/attempt_*/epoch_metrics.csv",
+      "run/trials/V5_MASTER/attempt_*/epoch_ic.png",
+      "run/trials/V5_MASTER/attempt_*/full_cumulative_ic_rankic.png",
+      "run/trials/V5_MASTER/attempt_*/train_daily_metrics.csv",
+      "run/trials/V5_MASTER/attempt_*/valid_daily_metrics.csv",
+      "run/trials/V5_MASTER/attempt_*/test_daily_metrics.csv",
+      "run/trials/V6_MASTER/attempt_*/best.pt",
+      "run/trials/V6_MASTER/attempt_*/last.pt",
+      "run/trials/V6_MASTER/attempt_*/config.json",
+      "run/trials/V6_MASTER/attempt_*/metrics.json",
+      "run/trials/V6_MASTER/attempt_*/history.json",
+      "run/trials/V6_MASTER/attempt_*/epoch_metrics.csv",
+      "run/trials/V6_MASTER/attempt_*/epoch_ic.png",
+      "run/trials/V6_MASTER/attempt_*/full_cumulative_ic_rankic.png",
+      "run/trials/V6_MASTER/attempt_*/train_daily_metrics.csv",
+      "run/trials/V6_MASTER/attempt_*/valid_daily_metrics.csv",
+      "run/trials/V6_MASTER/attempt_*/test_daily_metrics.csv"
+    ]
+  }
+}
