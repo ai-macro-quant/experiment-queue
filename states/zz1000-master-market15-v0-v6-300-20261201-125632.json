@@ -1,5 +1,8 @@
 {
   "task_id": "zz1000-master-market15-v0-v6-300-20261201-125632",
-  "status": "queued",
-  "updated_at": "2026-12-01T04:57:13+00:00"
+  "status": "running",
+  "worker": "desktop-dcm9hbn-attention",
+  "claimed_at": "2026-12-01T05:33:46+00:00",
+  "claim_commit": "e3ba3200332bff59adc5104c5bb3f0a3fad60af4",
+  "updated_at": "2026-12-01T05:33:49+00:00"
 }
