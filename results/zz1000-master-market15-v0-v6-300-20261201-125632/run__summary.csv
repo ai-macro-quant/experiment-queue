@@ -1,0 +1,8 @@
+﻿trial,learning_rate,weight_decay,patience,seed,dropout,extractor,gate_version,status
+V0_MASTER,0.0001,0.01,15,42,0.1,master,V0,pending
+V1_MASTER,0.0001,0.01,15,42,0.1,master,V1,pending
+V2_MASTER,0.0001,0.01,15,42,0.1,master,V2,pending
+V3_MASTER,0.0001,0.01,15,42,0.1,master,V3,pending
+V4_MASTER,0.0001,0.01,15,42,0.1,master,V4,pending
+V5_MASTER,0.0001,0.01,15,42,0.1,master,V5,pending
+V6_MASTER,0.0001,0.01,15,42,0.1,master,V6,pending
