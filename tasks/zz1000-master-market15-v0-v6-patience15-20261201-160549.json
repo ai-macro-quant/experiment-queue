@@ -1,0 +1,247 @@
+{
+  "id": "zz1000-master-market15-v0-v6-patience15-20261201-160549",
+  "title": "中证1000 V0–V6 MASTER｜15维市场因子｜最多300轮｜早停15",
+  "project": "/private/tmp/zz1000-master15-patience15-qixw0ufk",
+  "command": [
+    "{python}",
+    "-u",
+    "src/train_master_versions.py",
+    "--data-config",
+    "master_market15_zz1000.json",
+    "--epochs",
+    "300",
+    "--early-stopping",
+    "--patience",
+    "15",
+    "--learning-rate",
+    "0.0001",
+    "--weight-decay",
+    "0.01",
+    "--warmup-epochs",
+    "5",
+    "--dropout",
+    "0.1",
+    "--seed",
+    "42",
+    "--lr-scheduler",
+    "none",
+    "--env-file",
+    "{env_file}",
+    "--output",
+    "{output_dir}/run",
+    "--fail-fast"
+  ],
+  "required_patterns": [
+    "training.log",
+    "run/summary.csv",
+    "run/summary.md",
+    "run/plan.json",
+    "run/data_config.json",
+    "run/dataset_snapshot.json",
+    "run/best_validation.json",
+    "run/trials/V0_MASTER/attempt_*/best.pt",
+    "run/trials/V0_MASTER/attempt_*/config.json",
+    "run/trials/V0_MASTER/attempt_*/metrics.json",
+    "run/trials/V0_MASTER/attempt_*/history.json",
+    "run/trials/V0_MASTER/attempt_*/epoch_metrics.csv",
+    "run/trials/V0_MASTER/attempt_*/epoch_ic.png",
+    "run/trials/V0_MASTER/attempt_*/full_cumulative_ic_rankic.png",
+    "run/trials/V0_MASTER/attempt_*/train_daily_metrics.csv",
+    "run/trials/V0_MASTER/attempt_*/valid_daily_metrics.csv",
+    "run/trials/V0_MASTER/attempt_*/test_daily_metrics.csv",
+    "run/trials/V1_MASTER/attempt_*/best.pt",
+    "run/trials/V1_MASTER/attempt_*/config.json",
+    "run/trials/V1_MASTER/attempt_*/metrics.json",
+    "run/trials/V1_MASTER/attempt_*/history.json",
+    "run/trials/V1_MASTER/attempt_*/epoch_metrics.csv",
+    "run/trials/V1_MASTER/attempt_*/epoch_ic.png",
+    "run/trials/V1_MASTER/attempt_*/full_cumulative_ic_rankic.png",
+    "run/trials/V1_MASTER/attempt_*/train_daily_metrics.csv",
+    "run/trials/V1_MASTER/attempt_*/valid_daily_metrics.csv",
+    "run/trials/V1_MASTER/attempt_*/test_daily_metrics.csv",
+    "run/trials/V2_MASTER/attempt_*/best.pt",
+    "run/trials/V2_MASTER/attempt_*/config.json",
+    "run/trials/V2_MASTER/attempt_*/metrics.json",
+    "run/trials/V2_MASTER/attempt_*/history.json",
+    "run/trials/V2_MASTER/attempt_*/epoch_metrics.csv",
+    "run/trials/V2_MASTER/attempt_*/epoch_ic.png",
+    "run/trials/V2_MASTER/attempt_*/full_cumulative_ic_rankic.png",
+    "run/trials/V2_MASTER/attempt_*/train_daily_metrics.csv",
+    "run/trials/V2_MASTER/attempt_*/valid_daily_metrics.csv",
+    "run/trials/V2_MASTER/attempt_*/test_daily_metrics.csv",
+    "run/trials/V3_MASTER/attempt_*/best.pt",
+    "run/trials/V3_MASTER/attempt_*/config.json",
+    "run/trials/V3_MASTER/attempt_*/metrics.json",
+    "run/trials/V3_MASTER/attempt_*/history.json",
+    "run/trials/V3_MASTER/attempt_*/epoch_metrics.csv",
+    "run/trials/V3_MASTER/attempt_*/epoch_ic.png",
+    "run/trials/V3_MASTER/attempt_*/full_cumulative_ic_rankic.png",
+    "run/trials/V3_MASTER/attempt_*/train_daily_metrics.csv",
+    "run/trials/V3_MASTER/attempt_*/valid_daily_metrics.csv",
+    "run/trials/V3_MASTER/attempt_*/test_daily_metrics.csv",
+    "run/trials/V4_MASTER/attempt_*/best.pt",
+    "run/trials/V4_MASTER/attempt_*/config.json",
+    "run/trials/V4_MASTER/attempt_*/metrics.json",
+    "run/trials/V4_MASTER/attempt_*/history.json",
+    "run/trials/V4_MASTER/attempt_*/epoch_metrics.csv",
+    "run/trials/V4_MASTER/attempt_*/epoch_ic.png",
+    "run/trials/V4_MASTER/attempt_*/full_cumulative_ic_rankic.png",
+    "run/trials/V4_MASTER/attempt_*/train_daily_metrics.csv",
+    "run/trials/V4_MASTER/attempt_*/valid_daily_metrics.csv",
+    "run/trials/V4_MASTER/attempt_*/test_daily_metrics.csv",
+    "run/trials/V5_MASTER/attempt_*/best.pt",
+    "run/trials/V5_MASTER/attempt_*/config.json",
+    "run/trials/V5_MASTER/attempt_*/metrics.json",
+    "run/trials/V5_MASTER/attempt_*/history.json",
+    "run/trials/V5_MASTER/attempt_*/epoch_metrics.csv",
+    "run/trials/V5_MASTER/attempt_*/epoch_ic.png",
+    "run/trials/V5_MASTER/attempt_*/full_cumulative_ic_rankic.png",
+    "run/trials/V5_MASTER/attempt_*/train_daily_metrics.csv",
+    "run/trials/V5_MASTER/attempt_*/valid_daily_metrics.csv",
+    "run/trials/V5_MASTER/attempt_*/test_daily_metrics.csv",
+    "run/trials/V6_MASTER/attempt_*/best.pt",
+    "run/trials/V6_MASTER/attempt_*/config.json",
+    "run/trials/V6_MASTER/attempt_*/metrics.json",
+    "run/trials/V6_MASTER/attempt_*/history.json",
+    "run/trials/V6_MASTER/attempt_*/epoch_metrics.csv",
+    "run/trials/V6_MASTER/attempt_*/epoch_ic.png",
+    "run/trials/V6_MASTER/attempt_*/full_cumulative_ic_rankic.png",
+    "run/trials/V6_MASTER/attempt_*/train_daily_metrics.csv",
+    "run/trials/V6_MASTER/attempt_*/valid_daily_metrics.csv",
+    "run/trials/V6_MASTER/attempt_*/test_daily_metrics.csv"
+  ],
+  "package_sha256": "ea7ef05b4b2794e708f54013bc8aeb4e45982ddeb4d68cc5bfb17d9732bee6cd",
+  "package_bytes": 53966,
+  "source_manifest": {
+    "format": 1,
+    "files": [
+      {
+        "path": "TASK.md",
+        "sha256": "02a5fc970aebc0c428fa59f51cc53ad5a58d0512c3d16a05366eb2acffed4c3b",
+        "size": 1039
+      },
+      {
+        "path": "database_config.json",
+        "sha256": "84ea3d06382cbaa63ad33dadeac779a7bd3c86f061894a8a17fd4612487c4c51",
+        "size": 2170
+      },
+      {
+        "path": "master_market15_zz1000.json",
+        "sha256": "36f9a9e9b12be8245bc460a7fedda4f50ad192ced1d6246efbb3ee6f848e44d3",
+        "size": 2830
+      },
+      {
+        "path": "requirements.txt",
+        "sha256": "c618e9f0f08a9dbddd562519bcbb72bc3cc8ad6157fa39c0e0448b09f131e224",
+        "size": 449
+      },
+      {
+        "path": "src/GRU.py",
+        "sha256": "7fb36afc8fd548e1d789252fa7c35111481b4534d33b6335f307ec57ecb4b0f3",
+        "size": 1415
+      },
+      {
+        "path": "src/Market_feature_gate.py",
+        "sha256": "70f9c9cf9168bddcb8d570d58339d6148374be0af33fa4333e470a658aa14a37",
+        "size": 7219
+      },
+      {
+        "path": "src/Master.py",
+        "sha256": "23bec5f6af21d2ec476a8cb6225aa43a63c2c0dcc4f00ce13818de60e9947055",
+        "size": 10609
+      },
+      {
+        "path": "src/Model.py",
+        "sha256": "72c03bfe239f7b955598ccfbbfc6b10ede4adfc6201a5f6544d7fe322395a8c8",
+        "size": 2237
+      },
+      {
+        "path": "src/config.py",
+        "sha256": "e55e20fd903893ab90fdab27e39839504004338fd45f4671c3f6d9d193cd8984",
+        "size": 4353
+      },
+      {
+        "path": "src/data.py",
+        "sha256": "e258488184ed45f608079188f806189c5d4c046decf3635eef6d9ef6f23ba4ff",
+        "size": 10329
+      },
+      {
+        "path": "src/database.py",
+        "sha256": "842adf1dfa7f0c6ea229a4f797d8fe1b9bc232d28cf936bbc02b0c775576d889",
+        "size": 3101
+      },
+      {
+        "path": "src/database_dataset.py",
+        "sha256": "3e21947ab3a5ba0fccc6276d8ebbbc0e98393bd11fbb9fbed405f6a7d0eef7d2",
+        "size": 21031
+      },
+      {
+        "path": "src/explicit_splits.py",
+        "sha256": "a4733ff680dfff952c839fd16948817514193857e7aefaa5bb4fddf611072aeb",
+        "size": 1583
+      },
+      {
+        "path": "src/market_features.py",
+        "sha256": "35c7e198c30299b9b91c9dbf01eba09acb5ad99a321fcd543307c687d0a08449",
+        "size": 14744
+      },
+      {
+        "path": "src/metric.py",
+        "sha256": "8b7e165b7f06e11977d1aaf40a1e6e1a429e508d02d85aafc4c9e5b407ba6be3",
+        "size": 1944
+      },
+      {
+        "path": "src/plot_cumulative.py",
+        "sha256": "83a75bac5433eebc5521ec6c7fda8be7ace591019fdadb631744c93ae4cd13c8",
+        "size": 4089
+      },
+      {
+        "path": "src/plot_explicit_splits.py",
+        "sha256": "8da7a8d0af890f733e82695fd1ab1f6c03a91dc22435ce35ecf65b42ce554595",
+        "size": 2244
+      },
+      {
+        "path": "src/plot_full_cumulative.py",
+        "sha256": "48a99baea017bfdcb8e764316b81b75e38a934c138423675c23b3957b4c67173",
+        "size": 3444
+      },
+      {
+        "path": "src/rolling_features.py",
+        "sha256": "817101322e6ee24137f8c611f44a483b06f6c582c586b0c74bd8a4d16da5c023",
+        "size": 1788
+      },
+      {
+        "path": "src/sweep.py",
+        "sha256": "5610412275dd2dae2294d53e45453fd08fbb5d770615a5eb1ab2f61a8981bd72",
+        "size": 16076
+      },
+      {
+        "path": "src/train_gru_versions.py",
+        "sha256": "23912686c0682c1e73ced51fefb57f314af91a7be47d13e162b5b9f0c0d2dcc2",
+        "size": 5499
+      },
+      {
+        "path": "src/train_master_versions.py",
+        "sha256": "3fa2f954915e8719d46a244814b427d473b7cdf85ef025ea38538fe73594416c",
+        "size": 177
+      },
+      {
+        "path": "src/trainer.py",
+        "sha256": "97c119dfe3d716a2a8f538d46b0bcb9669844ecc07d093391e8eaabc07080bab",
+        "size": 12971
+      },
+      {
+        "path": "task_expectations.json",
+        "sha256": "939a5a191dbae7f76c79955f5bdc63278a3ed7ecb9bf7d2a16b09c3a21c5473f",
+        "size": 5197
+      },
+      {
+        "path": "training_plan.json",
+        "sha256": "0376d02dc82dd4545fc4b12302b4cf17d0d991f7d93409a2b4f213d305e592c8",
+        "size": 17013
+      }
+    ]
+  },
+  "created_at": "2026-12-01T08:06:08+00:00",
+  "release_tag": "task-zz1000-master-market15-v0-v6-patience15-20261201-160549"
+}
