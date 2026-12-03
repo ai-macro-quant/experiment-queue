@@ -1,0 +1,33 @@
+{
+  "best_epoch": 6,
+  "epochs_ran": 21,
+  "device": "cpu",
+  "warmup_epochs": 5,
+  "selection_start_epoch": 6,
+  "min_epochs": 0,
+  "stop_reason": "early_stopping",
+  "early_stopping_enabled": true,
+  "evaluation_checkpoint": "best.pt",
+  "lr_reductions": 0,
+  "final_learning_rate": 0.0001,
+  "splits": {
+    "train": {
+      "days": 561,
+      "stock_days": 477150,
+      "mean_ic": 0.07869559708929137,
+      "mean_rank_ic": 0.09933010877147774
+    },
+    "valid": {
+      "days": 125,
+      "stock_days": 101421,
+      "mean_ic": 0.0474607906269785,
+      "mean_rank_ic": 0.09585128488457648
+    },
+    "test": {
+      "days": 177,
+      "stock_days": 148336,
+      "mean_ic": 0.04226687179186577,
+      "mean_rank_ic": 0.09826436816151436
+    }
+  }
+}
