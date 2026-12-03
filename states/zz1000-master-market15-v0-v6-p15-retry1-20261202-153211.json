@@ -1,8 +1,9 @@
 {
   "task_id": "zz1000-master-market15-v0-v6-p15-retry1-20261202-153211",
-  "status": "running",
+  "status": "completed",
   "worker": "desktop-dcm9hbn-attention",
-  "claimed_at": "2026-12-02T07:41:06+00:00",
-  "claim_commit": "e21ec16c00d5ab77ae3b878aaa42eb9c9b6ae2f7",
-  "updated_at": "2026-12-02T07:41:09+00:00"
+  "exit_code": 0,
+  "missing_required_patterns": [],
+  "result_sha256": "07e8458823c0e64b4d566a9cdf6d2a862418c1466a53d0650bef897ea902d1cd",
+  "updated_at": "2026-12-03T22:03:12+00:00"
 }
