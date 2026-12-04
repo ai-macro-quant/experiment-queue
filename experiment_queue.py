@@ -216,17 +216,17 @@ def result_sort_time(task_id: str, task: dict, state: dict) -> datetime:
 def index_text(ghc: GitHub, directory: str, title: str, exclude_readme: bool = False) -> str:
     items = ghc.list_dir(directory); rows = [f"# {title}", "", "[返回实验中心](../README.md)", ""]
     if directory == "tasks":
-        rows += ["| 任务 | 状态 | 实验名称 | 完整代码包 |", "|---|---|---|---|"]
+        rows += ["| 序号 | 任务 | 状态 | 实验名称 | 完整代码包 |", "|---:|---|---|---|---|"]
         states = {}
         for x in ghc.list_dir("states"):
             if x.get("name", "").endswith(".json"):
                 got = ghc.get_file("states/" + x["name"])
                 if got: states[x["name"][:-5]] = json.loads(got[1]).get("status", "unknown")
-        for x in sorted(items, key=lambda y: y.get("name", "")):
-            name = x.get("name", "")
-            if name.endswith(".json"):
-                task = json.loads(ghc.get_file(directory + "/" + name)[1]); tid = name[:-5]
-                rows.append(f"| [{tid}]({name}) | {states.get(tid, 'unknown')} | {task.get('title', '')} | [task-{tid}](https://github.com/{ghc.repo}/releases/tag/task-{tid}) |")
+        task_files = sorted(item["name"] for item in items if item.get("name", "").endswith(".json"))
+        for number, name in enumerate(task_files, start=1):
+            task = json.loads(ghc.get_file(f"{directory}/{name}")[1])
+            tid = name[:-5]
+            rows.append(f"| {number} | [{tid}]({name}) | {states.get(tid, 'unknown')} | {task.get('title', '')} | [task-{tid}](https://github.com/{ghc.repo}/releases/tag/task-{tid}) |")
         return "\n".join(rows) + "\n"
     if directory == "results":
         rows += ["| 序号 | 任务 | 状态 | 完整训练结果 |", "|---:|---|---|---|"]
