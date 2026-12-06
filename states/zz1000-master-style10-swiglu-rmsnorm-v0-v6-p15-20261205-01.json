@@ -1,5 +1,8 @@
 {
   "task_id": "zz1000-master-style10-swiglu-rmsnorm-v0-v6-p15-20261205-01",
-  "status": "queued",
-  "updated_at": "2026-12-05T06:53:52+00:00"
+  "status": "running",
+  "worker": "desktop-dcm9hbn-attention",
+  "claimed_at": "2026-12-06T17:22:45+00:00",
+  "claim_commit": "e6dd3678cdb383838f8f0cae9412b6c384afa889",
+  "updated_at": "2026-12-06T17:22:48+00:00"
 }
