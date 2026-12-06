@@ -1,0 +1,479 @@
+{
+  "task_id": "zz1000-master-market15-v0-v6-policyzero-p15-20261204-215724",
+  "tag": "result-zz1000-master-market15-v0-v6-policyzero-p15-20261204-215724",
+  "archive_sha256": "7f96936d37fd2775b5494d842affd211294ca93ae93fe78a51fa7757d65bd12a",
+  "assets": [
+    "results-zz1000-master-market15-v0-v6-policyzero-p15-20261204-215724.zip"
+  ],
+  "manifest": {
+    "task_id": "zz1000-master-market15-v0-v6-policyzero-p15-20261204-215724",
+    "worker": "desktop-dcm9hbn-attention",
+    "command": [
+      "{python}",
+      "-u",
+      "src/train_master_versions.py",
+      "--data-config",
+      "master_market15_zz1000.json",
+      "--epochs",
+      "300",
+      "--early-stopping",
+      "--patience",
+      "15",
+      "--learning-rate",
+      "0.0001",
+      "--weight-decay",
+      "0.01",
+      "--warmup-epochs",
+      "5",
+      "--dropout",
+      "0.1",
+      "--seed",
+      "42",
+      "--lr-scheduler",
+      "none",
+      "--env-file",
+      "{env_file}",
+      "--output",
+      "{output_dir}/run",
+      "--fail-fast"
+    ],
+    "source_package_sha256": "f6bb053ab9246669e060e69dc53c9726f395e7ab40132848ed129a79f53b46b9",
+    "exit_code": 0,
+    "started_at": "2026-12-04T15:21:25+00:00",
+    "finished_at": "2026-12-06T16:34:48+00:00",
+    "latest_output_mtime": "2026-12-06T16:34:47+00:00",
+    "files": [
+      {
+        "path": "run/.sweep.lock",
+        "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "size": 1
+      },
+      {
+        "path": "run/best_validation.json",
+        "sha256": "e68a9d2f75e3d424534216d3c16708a83f8d06d0f6ba2fd0263a78f584381bea",
+        "size": 1898
+      },
+      {
+        "path": "run/data_config.json",
+        "sha256": "349443884e9dbdfaeaf54c409a8645ffd957577682f96ad0f3c779b112dd49b8",
+        "size": 2997
+      },
+      {
+        "path": "run/dataset_snapshot.json",
+        "sha256": "b89f129a973f5f4cf63669284dce8da10eb1bc1b36db786ac26949dd94973dfe",
+        "size": 6375
+      },
+      {
+        "path": "run/plan.json",
+        "sha256": "36b8e3ee6d6badb1b8f9bb8ec09270f261e9af3f454109e78ff0f9768d408354",
+        "size": 17667
+      },
+      {
+        "path": "run/summary.csv",
+        "sha256": "10b312731365afac41f1d14427738774da8196a181e62928c109f1e1aa256d1a",
+        "size": 1653
+      },
+      {
+        "path": "run/summary.md",
+        "sha256": "51495fdae296162eb19b09555e54d39777107f87b19ce2b7dca048505ac23e8e",
+        "size": 974
+      },
+      {
+        "path": "run/sweep.log",
+        "sha256": "2b379f939f235b158b74c4292757cc230762ea70a9e286d14f306b970401e15e",
+        "size": 379400
+      },
+      {
+        "path": "run/trials/V0_MASTER/attempt_001/best.pt",
+        "sha256": "1b57017396de68c9b29616f02c77a03636a674a1ee9685b0f3a1c9d1e5e1b08f",
+        "size": 42793
+      },
+      {
+        "path": "run/trials/V0_MASTER/attempt_001/config.json",
+        "sha256": "5d79bf75b60625a127696edd33e9781c6cf500e9ee104224d1089241dcd0d64a",
+        "size": 8293
+      },
+      {
+        "path": "run/trials/V0_MASTER/attempt_001/epoch_ic.png",
+        "sha256": "225d5001619b70825ec5f1d1225dc6a2cc870b79034930b88ce4264ca91dfd40",
+        "size": 91928
+      },
+      {
+        "path": "run/trials/V0_MASTER/attempt_001/epoch_metrics.csv",
+        "sha256": "24fc64d6979aba806e03fdeb2889d3fc155da0d18cae734829f85f3620effd52",
+        "size": 7455
+      },
+      {
+        "path": "run/trials/V0_MASTER/attempt_001/full_cumulative_ic_rankic.png",
+        "sha256": "22fbcb67b9d6c9f66feaaf10f762536fe5a3fc33deb225b4e9a60a90457a5b93",
+        "size": 161736
+      },
+      {
+        "path": "run/trials/V0_MASTER/attempt_001/history.json",
+        "sha256": "400564303df9a9d5ea575d8ff49967f83e4201acf07e86759888f03fee83f57c",
+        "size": 32843
+      },
+      {
+        "path": "run/trials/V0_MASTER/attempt_001/metrics.json",
+        "sha256": "59899780841ab336818637f4de196a925f751a4ec9d4e806767bc505eb5dcfc5",
+        "size": 793
+      },
+      {
+        "path": "run/trials/V0_MASTER/attempt_001/test_daily_metrics.csv",
+        "sha256": "18ae8b4435f1e89c500de175c817824f163fc69a3be8f772bdf731dd359a2ec0",
+        "size": 22434
+      },
+      {
+        "path": "run/trials/V0_MASTER/attempt_001/train_daily_metrics.csv",
+        "sha256": "944bd1988db806607e4a2cd5964e60b60aa74c49586a7aaf9002a81e5e1948ef",
+        "size": 82403
+      },
+      {
+        "path": "run/trials/V0_MASTER/attempt_001/valid_daily_metrics.csv",
+        "sha256": "3680d6418d28549d343b3a455bb7ff3e5507240e2a19a9357ea0b7375bf86d5e",
+        "size": 22257
+      },
+      {
+        "path": "run/trials/V0_MASTER/state.json",
+        "sha256": "016494f5a3c8465eb910fd4f2ef9b372e7fddf07a6cd5ac34bf17752a179ede3",
+        "size": 60
+      },
+      {
+        "path": "run/trials/V1_MASTER/attempt_001/best.pt",
+        "sha256": "297773a3f259e9a13e247fcf6ec68a51cfca4263f62b42f8383112037a52a045",
+        "size": 44829
+      },
+      {
+        "path": "run/trials/V1_MASTER/attempt_001/config.json",
+        "sha256": "efdab74d10e44b7d7b20fb375e0c0e9b8ab2ec9c601e76a6daff8a382d4bc94a",
+        "size": 8293
+      },
+      {
+        "path": "run/trials/V1_MASTER/attempt_001/epoch_ic.png",
+        "sha256": "0914258b6732ff4d7d24acd1b312dda620f4d8df6a98c6912348019eebdb577e",
+        "size": 82966
+      },
+      {
+        "path": "run/trials/V1_MASTER/attempt_001/epoch_metrics.csv",
+        "sha256": "ab2907c12c0473aaaa0868ce68a81fe7356b9ac0b91f63a038d1d3c7984a9d8f",
+        "size": 4279
+      },
+      {
+        "path": "run/trials/V1_MASTER/attempt_001/full_cumulative_ic_rankic.png",
+        "sha256": "38c12c3d938a2cc388c78e3dbc753656db5c375b39c423f2fb8005b95487592f",
+        "size": 162765
+      },
+      {
+        "path": "run/trials/V1_MASTER/attempt_001/history.json",
+        "sha256": "2ccfe62b03c92484b2ed0a8282910b8396d20c6657ed7d270f7e7d406b976fe6",
+        "size": 18474
+      },
+      {
+        "path": "run/trials/V1_MASTER/attempt_001/metrics.json",
+        "sha256": "d19415b21b8dd4b8d7f2a0e51e8fc838542e0a0cbb764092361db6cb28a20c76",
+        "size": 793
+      },
+      {
+        "path": "run/trials/V1_MASTER/attempt_001/test_daily_metrics.csv",
+        "sha256": "7b2373e2be1b12af98e16163b19e04604d6089421ff51892c0ffb87381611a10",
+        "size": 22252
+      },
+      {
+        "path": "run/trials/V1_MASTER/attempt_001/train_daily_metrics.csv",
+        "sha256": "4f1608fa0182abba560e8873e6658ace8aa2b2b270701c73cb6c44a12f0e0286",
+        "size": 82388
+      },
+      {
+        "path": "run/trials/V1_MASTER/attempt_001/valid_daily_metrics.csv",
+        "sha256": "1c5f5ea7d7e865d73add882b1abaa14033d5a5633f19e8dae20ea810c312d0bd",
+        "size": 22242
+      },
+      {
+        "path": "run/trials/V1_MASTER/state.json",
+        "sha256": "016494f5a3c8465eb910fd4f2ef9b372e7fddf07a6cd5ac34bf17752a179ede3",
+        "size": 60
+      },
+      {
+        "path": "run/trials/V2_MASTER/attempt_001/best.pt",
+        "sha256": "6b28b4c2da0b6f0a38d01ce4fb2b81072444bce4ee9489c4194991ed2556fe7a",
+        "size": 49285
+      },
+      {
+        "path": "run/trials/V2_MASTER/attempt_001/config.json",
+        "sha256": "1b599449f1777cc9ca7e0ed2f45578c3f981527751a67e46ea81daf3d1aae292",
+        "size": 8293
+      },
+      {
+        "path": "run/trials/V2_MASTER/attempt_001/epoch_ic.png",
+        "sha256": "fcdf0dbc4461a525d200ee20c0310ce42ca36a066d20502bbe70d81b09197999",
+        "size": 81423
+      },
+      {
+        "path": "run/trials/V2_MASTER/attempt_001/epoch_metrics.csv",
+        "sha256": "4adeffa6eb1afa732ff280f14948aa7a6e4f18f34489716a07d373edfc196c77",
+        "size": 4902
+      },
+      {
+        "path": "run/trials/V2_MASTER/attempt_001/full_cumulative_ic_rankic.png",
+        "sha256": "f464e904a19b53471bc6deafaf90267c1df055ae796e312deb244c1915a95714",
+        "size": 171673
+      },
+      {
+        "path": "run/trials/V2_MASTER/attempt_001/history.json",
+        "sha256": "b45ae3b2f1cdf23202104f4788352220bc22c079a622846e83676f974929e3ff",
+        "size": 21229
+      },
+      {
+        "path": "run/trials/V2_MASTER/attempt_001/metrics.json",
+        "sha256": "bc811cc38220269ffc832d90b43245af1fdb3c0836fd4212a6b0e3f4c3c7e29f",
+        "size": 794
+      },
+      {
+        "path": "run/trials/V2_MASTER/attempt_001/test_daily_metrics.csv",
+        "sha256": "695ee88b7c48c26843ecc06a0a65e4c59ba1f1871cef53bc14be15b83677a53d",
+        "size": 22440
+      },
+      {
+        "path": "run/trials/V2_MASTER/attempt_001/train_daily_metrics.csv",
+        "sha256": "aee02d86c6b5dfe840b8f4d45970db35e862818ef63887847f2d329111c5ce41",
+        "size": 82664
+      },
+      {
+        "path": "run/trials/V2_MASTER/attempt_001/valid_daily_metrics.csv",
+        "sha256": "2b8b3b7a42085bd1d448f53050430d0d26e8c30f0dca36b1526298b2bc2311bc",
+        "size": 22277
+      },
+      {
+        "path": "run/trials/V2_MASTER/state.json",
+        "sha256": "016494f5a3c8465eb910fd4f2ef9b372e7fddf07a6cd5ac34bf17752a179ede3",
+        "size": 60
+      },
+      {
+        "path": "run/trials/V3_MASTER/attempt_001/best.pt",
+        "sha256": "303ffb0e47f60c136834983053ad3675c8a4352fac1986a2cac37082d2fca054",
+        "size": 49285
+      },
+      {
+        "path": "run/trials/V3_MASTER/attempt_001/config.json",
+        "sha256": "6acd429b83d62d83f99a6da16fbfd4ec995c5c6a923396506afcf1eda64946f6",
+        "size": 8293
+      },
+      {
+        "path": "run/trials/V3_MASTER/attempt_001/epoch_ic.png",
+        "sha256": "dd2f9ec0f8f993ccd413dc3a8a325478cf55f22fa03dd195d9be1cfcce1de9a6",
+        "size": 89568
+      },
+      {
+        "path": "run/trials/V3_MASTER/attempt_001/epoch_metrics.csv",
+        "sha256": "e7e62fc0b5047b0ea3d6bc10c2de62817cd4d69c50d61fce901ad1d24540abc4",
+        "size": 7478
+      },
+      {
+        "path": "run/trials/V3_MASTER/attempt_001/full_cumulative_ic_rankic.png",
+        "sha256": "840ab65054634cb0e47a079250687e9e22fda4f58c1fc24564f46705fc4e893b",
+        "size": 154693
+      },
+      {
+        "path": "run/trials/V3_MASTER/attempt_001/history.json",
+        "sha256": "85c8f13ff3c460f910239ccfe551bfb0f87ff7cb1b56522198b0149ef00194d1",
+        "size": 32866
+      },
+      {
+        "path": "run/trials/V3_MASTER/attempt_001/metrics.json",
+        "sha256": "61f52ae22026f874691e0ecb09951563f9770b1d474126fdecfc3fd917aa8126",
+        "size": 793
+      },
+      {
+        "path": "run/trials/V3_MASTER/attempt_001/test_daily_metrics.csv",
+        "sha256": "463a24ad7c5bef83f89d307d702e14cf08c1af32bf45b3a533c8c3d3da5b5700",
+        "size": 22385
+      },
+      {
+        "path": "run/trials/V3_MASTER/attempt_001/train_daily_metrics.csv",
+        "sha256": "8b7a8c6f0d93add001e12867bfa7bbe56fabcf8927ccaba610f74d3b3f56fce7",
+        "size": 82264
+      },
+      {
+        "path": "run/trials/V3_MASTER/attempt_001/valid_daily_metrics.csv",
+        "sha256": "0c6dbe25c665b6181c4165e078fa0b5357337569fe15bf3df5f1858884977f6e",
+        "size": 22293
+      },
+      {
+        "path": "run/trials/V3_MASTER/state.json",
+        "sha256": "016494f5a3c8465eb910fd4f2ef9b372e7fddf07a6cd5ac34bf17752a179ede3",
+        "size": 60
+      },
+      {
+        "path": "run/trials/V4_MASTER/attempt_001/best.pt",
+        "sha256": "a4dcfc3d5ca6392753d402ceeb3ac2b0e12ed695ad9ee4a52b71d80513a296b4",
+        "size": 49535
+      },
+      {
+        "path": "run/trials/V4_MASTER/attempt_001/config.json",
+        "sha256": "35589aeba8387cf580e2894514cba1ecaa1491f6265fefe46bc7e8295e93a507",
+        "size": 8293
+      },
+      {
+        "path": "run/trials/V4_MASTER/attempt_001/epoch_ic.png",
+        "sha256": "7be99080ace428e5610f3f79afed60c8cee51b2a8365e4bc630d20abefdaac15",
+        "size": 91232
+      },
+      {
+        "path": "run/trials/V4_MASTER/attempt_001/epoch_metrics.csv",
+        "sha256": "d89843842576dd09b164c67e3ec3a48796734306b076103486fc93820c19af11",
+        "size": 7611
+      },
+      {
+        "path": "run/trials/V4_MASTER/attempt_001/full_cumulative_ic_rankic.png",
+        "sha256": "718617cedb2650488e125e44795b261ae70162eac1fc10050c4502a0734da543",
+        "size": 155332
+      },
+      {
+        "path": "run/trials/V4_MASTER/attempt_001/history.json",
+        "sha256": "a01b1d1bd275cd609140682497f0258562e16659bb265d6afa403fe7158f13cb",
+        "size": 33532
+      },
+      {
+        "path": "run/trials/V4_MASTER/attempt_001/metrics.json",
+        "sha256": "f40b049369e737e533f3712fb8557c337aafce05e4f30010fbba16ed80e225ac",
+        "size": 794
+      },
+      {
+        "path": "run/trials/V4_MASTER/attempt_001/test_daily_metrics.csv",
+        "sha256": "fbe5c7444b0275715f97f872a86db214958a9ed1259c961b9294d62a68d4fbba",
+        "size": 22388
+      },
+      {
+        "path": "run/trials/V4_MASTER/attempt_001/train_daily_metrics.csv",
+        "sha256": "e201870e15646ae6bd50ee82788fbca50442be76ea288a1da04396331ffb6fe8",
+        "size": 82212
+      },
+      {
+        "path": "run/trials/V4_MASTER/attempt_001/valid_daily_metrics.csv",
+        "sha256": "3febd020066d48bc3f5acbe7fe67b2c22109390addb77b5115d374a7deffc9f9",
+        "size": 22257
+      },
+      {
+        "path": "run/trials/V4_MASTER/state.json",
+        "sha256": "016494f5a3c8465eb910fd4f2ef9b372e7fddf07a6cd5ac34bf17752a179ede3",
+        "size": 60
+      },
+      {
+        "path": "run/trials/V5_MASTER/attempt_001/best.pt",
+        "sha256": "c03cc13c171ae82da916aa2fe2bdae9b8a3fefb25e22b299b619ef2925b3c646",
+        "size": 65267
+      },
+      {
+        "path": "run/trials/V5_MASTER/attempt_001/config.json",
+        "sha256": "2e8f4406aabdd8ae2a949012c48ef48d6943c53382ab8df7dfe00c1d5c5f965b",
+        "size": 8293
+      },
+      {
+        "path": "run/trials/V5_MASTER/attempt_001/epoch_ic.png",
+        "sha256": "8d756f61e56ab24380d5007e2f26c96038bbcda00997c3501a58ff6cbcecbb46",
+        "size": 92246
+      },
+      {
+        "path": "run/trials/V5_MASTER/attempt_001/epoch_metrics.csv",
+        "sha256": "88bd1c71f427408002adcbd0ff25c88817d8fd67847a2817fde55b62dd61506f",
+        "size": 6399
+      },
+      {
+        "path": "run/trials/V5_MASTER/attempt_001/full_cumulative_ic_rankic.png",
+        "sha256": "0a1503101720d08cad25b44e679cf326706f541c6619da6f010d76d296c77377",
+        "size": 156504
+      },
+      {
+        "path": "run/trials/V5_MASTER/attempt_001/history.json",
+        "sha256": "d1d247353e3f0218cb29b5950ddfc539a46e949976b3f9d8ce92a1e2722882fd",
+        "size": 28056
+      },
+      {
+        "path": "run/trials/V5_MASTER/attempt_001/metrics.json",
+        "sha256": "008a3ddb55dc83b7adc0a7596bbe79b301db26a6e62a39513a2a1ba87dba3e0f",
+        "size": 793
+      },
+      {
+        "path": "run/trials/V5_MASTER/attempt_001/test_daily_metrics.csv",
+        "sha256": "ca070a55cccd1ea0addb5498e89bc3dcbf98f80c4f63b9a5096408a04101462f",
+        "size": 22420
+      },
+      {
+        "path": "run/trials/V5_MASTER/attempt_001/train_daily_metrics.csv",
+        "sha256": "b2e7a58d1b9ea1a8ef67fd8ef155eeb23b72302a340f33627af0109340f513c4",
+        "size": 82259
+      },
+      {
+        "path": "run/trials/V5_MASTER/attempt_001/valid_daily_metrics.csv",
+        "sha256": "a0b4bbca68dffca984b683fbe07ca22befdce72b3a172245195a5228a67c8a8d",
+        "size": 22308
+      },
+      {
+        "path": "run/trials/V5_MASTER/state.json",
+        "sha256": "016494f5a3c8465eb910fd4f2ef9b372e7fddf07a6cd5ac34bf17752a179ede3",
+        "size": 60
+      },
+      {
+        "path": "run/trials/V6_MASTER/attempt_001/best.pt",
+        "sha256": "cfa58ad749d46b520b218b7cf2e2f8ddadd2454e13dc52b8c712141f2e540c6e",
+        "size": 73859
+      },
+      {
+        "path": "run/trials/V6_MASTER/attempt_001/config.json",
+        "sha256": "144d11866e789460a1d3e4cbd0346ae5ecf7705f4181a67a08cad230e962d592",
+        "size": 8293
+      },
+      {
+        "path": "run/trials/V6_MASTER/attempt_001/epoch_ic.png",
+        "sha256": "cce6872b0d7f7723a82fde669fcceb74d1314e4fdaf88affd6bfd9641ba739eb",
+        "size": 88821
+      },
+      {
+        "path": "run/trials/V6_MASTER/attempt_001/epoch_metrics.csv",
+        "sha256": "7467651e152b8703681f4f9e1ec9dd45f6c957b51a94549f059271944a7e2492",
+        "size": 5789
+      },
+      {
+        "path": "run/trials/V6_MASTER/attempt_001/full_cumulative_ic_rankic.png",
+        "sha256": "c9b23d8253daff00789aaa682d67c0db301cadd9619ac87465246a92ff997d1d",
+        "size": 154188
+      },
+      {
+        "path": "run/trials/V6_MASTER/attempt_001/history.json",
+        "sha256": "3f6c928bc140dedd00322e33d2b4c082290cb6c6c3861d97b7e1ed29c6564a3d",
+        "size": 25314
+      },
+      {
+        "path": "run/trials/V6_MASTER/attempt_001/metrics.json",
+        "sha256": "94998663bb06d33f3291391ed217b1c7404afef0f7a743084e3f5cfc34cf08ea",
+        "size": 793
+      },
+      {
+        "path": "run/trials/V6_MASTER/attempt_001/test_daily_metrics.csv",
+        "sha256": "65bc63bf5e1df5ed5c93d4f1742aafab6adfe8eb1f5b6b51730176b5fdce1dfe",
+        "size": 22458
+      },
+      {
+        "path": "run/trials/V6_MASTER/attempt_001/train_daily_metrics.csv",
+        "sha256": "3ebe6a8d88b951a81d950855abd9eb48644d17eae24d65d85b26a503cce2e8e6",
+        "size": 82360
+      },
+      {
+        "path": "run/trials/V6_MASTER/attempt_001/valid_daily_metrics.csv",
+        "sha256": "d9ca859ec82b0570e6885274a0b47fa7cfbe71ac0248799f0822a125422f0c7a",
+        "size": 22275
+      },
+      {
+        "path": "run/trials/V6_MASTER/state.json",
+        "sha256": "016494f5a3c8465eb910fd4f2ef9b372e7fddf07a6cd5ac34bf17752a179ede3",
+        "size": 60
+      },
+      {
+        "path": "training.log",
+        "sha256": "4d733f7bbb45caa9aa49e6df834c21ea4e8277d8bf8110063cb05f30d9066763",
+        "size": 379794
+      }
+    ],
+    "missing_required_patterns": []
+  }
+}
