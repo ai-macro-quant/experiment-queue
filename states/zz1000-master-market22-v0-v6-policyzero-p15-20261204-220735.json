@@ -1,5 +1,8 @@
 {
   "task_id": "zz1000-master-market22-v0-v6-policyzero-p15-20261204-220735",
-  "status": "queued",
-  "updated_at": "2026-12-07T08:47:06+00:00"
+  "status": "running",
+  "worker": "desktop-dcm9hbn-attention",
+  "claimed_at": "2026-12-08T14:11:57+00:00",
+  "claim_commit": "b8159c4a245b462595e449e26a397674cd35fafa",
+  "updated_at": "2026-12-08T14:12:00+00:00"
 }
