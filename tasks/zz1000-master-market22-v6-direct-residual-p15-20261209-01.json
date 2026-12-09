@@ -1,0 +1,162 @@
+{
+  "id": "zz1000-master-market22-v6-direct-residual-p15-20261209-01",
+  "title": "中证1000 MASTER V6｜22维市场因子｜固定系数1直接残差｜早停15",
+  "project": "/Users/y-feng/Desktop/富果投资/数据库使用/queue/zz1000-master-v6-direct-residual/source",
+  "command": [
+    "{python}",
+    "-u",
+    "src/sweep.py",
+    "--sweep-config",
+    "sweep_config.json",
+    "--data-config",
+    "master_market22_zz1000.json",
+    "--env-file",
+    "{env_file}",
+    "--output",
+    "{output_dir}/run",
+    "--fail-fast"
+  ],
+  "required_patterns": [
+    "training.log",
+    "run/summary.csv",
+    "run/summary.md",
+    "run/plan.json",
+    "run/data_config.json",
+    "run/dataset_snapshot.json",
+    "run/best_validation.json",
+    "run/trials/0001_lr0.0001_wd0.01_p15_d0.1/attempt_*/best.pt",
+    "run/trials/0001_lr0.0001_wd0.01_p15_d0.1/attempt_*/config.json",
+    "run/trials/0001_lr0.0001_wd0.01_p15_d0.1/attempt_*/metrics.json",
+    "run/trials/0001_lr0.0001_wd0.01_p15_d0.1/attempt_*/history.json",
+    "run/trials/0001_lr0.0001_wd0.01_p15_d0.1/attempt_*/epoch_metrics.csv",
+    "run/trials/0001_lr0.0001_wd0.01_p15_d0.1/attempt_*/epoch_ic.png",
+    "run/trials/0001_lr0.0001_wd0.01_p15_d0.1/attempt_*/full_cumulative_ic_rankic.png",
+    "run/trials/0001_lr0.0001_wd0.01_p15_d0.1/attempt_*/train_daily_metrics.csv",
+    "run/trials/0001_lr0.0001_wd0.01_p15_d0.1/attempt_*/valid_daily_metrics.csv",
+    "run/trials/0001_lr0.0001_wd0.01_p15_d0.1/attempt_*/test_daily_metrics.csv"
+  ],
+  "package_sha256": "acdcc252fddb55ed30a1f108431c88cfe6e05d624890aeb4179771fdf9f25f7a",
+  "package_bytes": 51164,
+  "source_manifest": {
+    "format": 1,
+    "files": [
+      {
+        "path": "TASK.md",
+        "sha256": "e67d302213adafb917855dd711186980b7546cc3f93db265d502a5a53a53dfe9",
+        "size": 1701
+      },
+      {
+        "path": "master_market22_zz1000.json",
+        "sha256": "7ad778220699eac49d6301583b536b5ff6a1faae86e4a62e78978e76550ae4f4",
+        "size": 3033
+      },
+      {
+        "path": "requirements.txt",
+        "sha256": "c618e9f0f08a9dbddd562519bcbb72bc3cc8ad6157fa39c0e0448b09f131e224",
+        "size": 449
+      },
+      {
+        "path": "src/GRU.py",
+        "sha256": "7fb36afc8fd548e1d789252fa7c35111481b4534d33b6335f307ec57ecb4b0f3",
+        "size": 1415
+      },
+      {
+        "path": "src/Market_feature_gate.py",
+        "sha256": "5f5a86b6287078f6dca623c05d205fa354a3aee3015068d03e26c6c71611e9fb",
+        "size": 7191
+      },
+      {
+        "path": "src/Master.py",
+        "sha256": "23bec5f6af21d2ec476a8cb6225aa43a63c2c0dcc4f00ce13818de60e9947055",
+        "size": 10609
+      },
+      {
+        "path": "src/Model.py",
+        "sha256": "72c03bfe239f7b955598ccfbbfc6b10ede4adfc6201a5f6544d7fe322395a8c8",
+        "size": 2237
+      },
+      {
+        "path": "src/config.py",
+        "sha256": "ada4a8cf62c54137e0be9382f1d1f068db39e64beba5bf4b6ff4b6386f69b275",
+        "size": 4353
+      },
+      {
+        "path": "src/data.py",
+        "sha256": "6596e9a679312ddf1fec9711a36b3d4cbc9f26a2079b9e647dcd99ab840d53df",
+        "size": 10329
+      },
+      {
+        "path": "src/database.py",
+        "sha256": "842adf1dfa7f0c6ea229a4f797d8fe1b9bc232d28cf936bbc02b0c775576d889",
+        "size": 3101
+      },
+      {
+        "path": "src/database_dataset.py",
+        "sha256": "3e21947ab3a5ba0fccc6276d8ebbbc0e98393bd11fbb9fbed405f6a7d0eef7d2",
+        "size": 21031
+      },
+      {
+        "path": "src/explicit_splits.py",
+        "sha256": "a4733ff680dfff952c839fd16948817514193857e7aefaa5bb4fddf611072aeb",
+        "size": 1583
+      },
+      {
+        "path": "src/market_features.py",
+        "sha256": "9a2c5e674f1ae347f495b623bbda2e7ad2759912dfb43677b69836152ba44e76",
+        "size": 16061
+      },
+      {
+        "path": "src/metric.py",
+        "sha256": "8b7e165b7f06e11977d1aaf40a1e6e1a429e508d02d85aafc4c9e5b407ba6be3",
+        "size": 1944
+      },
+      {
+        "path": "src/plot_cumulative.py",
+        "sha256": "83a75bac5433eebc5521ec6c7fda8be7ace591019fdadb631744c93ae4cd13c8",
+        "size": 4089
+      },
+      {
+        "path": "src/plot_explicit_splits.py",
+        "sha256": "8da7a8d0af890f733e82695fd1ab1f6c03a91dc22435ce35ecf65b42ce554595",
+        "size": 2244
+      },
+      {
+        "path": "src/plot_full_cumulative.py",
+        "sha256": "48a99baea017bfdcb8e764316b81b75e38a934c138423675c23b3957b4c67173",
+        "size": 3444
+      },
+      {
+        "path": "src/rolling_features.py",
+        "sha256": "817101322e6ee24137f8c611f44a483b06f6c582c586b0c74bd8a4d16da5c023",
+        "size": 1788
+      },
+      {
+        "path": "src/sweep.py",
+        "sha256": "695246de7bb2104a2c891649ade260df86a82858f32e2b7e0a4b541c9baf1394",
+        "size": 16857
+      },
+      {
+        "path": "src/trainer.py",
+        "sha256": "97c119dfe3d716a2a8f538d46b0bcb9669844ecc07d093391e8eaabc07080bab",
+        "size": 12971
+      },
+      {
+        "path": "sweep_config.json",
+        "sha256": "886792e30bdc438a4d2d07ca8970bf68b58b6f4f59c397f36932d699f98ff6f6",
+        "size": 557
+      },
+      {
+        "path": "task_expectations.json",
+        "sha256": "3934b0db25d710ec7a22f2abed8722e24cfc5627fc3bb6af12be1acf191b17a9",
+        "size": 1338
+      },
+      {
+        "path": "training_plan.json",
+        "sha256": "9e899076e3eee2f8f533009ad7b60134e576ecb5ba69c26fbbbb575d788c99bf",
+        "size": 7472
+      }
+    ]
+  },
+  "created_at": "2026-12-09T07:42:38+00:00",
+  "release_tag": "task-zz1000-master-market22-v6-direct-residual-p15-20261209-01"
+}
