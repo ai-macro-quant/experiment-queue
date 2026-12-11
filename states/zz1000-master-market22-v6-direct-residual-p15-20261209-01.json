@@ -1,8 +1,9 @@
 {
   "task_id": "zz1000-master-market22-v6-direct-residual-p15-20261209-01",
-  "status": "running",
+  "status": "completed",
   "worker": "desktop-dcm9hbn-attention",
-  "claimed_at": "2026-12-11T03:11:08+00:00",
-  "claim_commit": "a396d78a30f1405257878f0b29a50fe1688ffff1",
-  "updated_at": "2026-12-11T03:11:12+00:00"
+  "exit_code": 0,
+  "missing_required_patterns": [],
+  "result_sha256": "12f82fecab9a389f569c65de079943edb5070d1fa4d18ef36c24aee3edb8dd8f",
+  "updated_at": "2026-12-11T11:06:47+00:00"
 }
