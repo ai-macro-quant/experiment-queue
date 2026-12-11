@@ -1,0 +1,134 @@
+{
+  "task_id": "zz1000-master-market22-v6-direct-residual-p15-20261209-01",
+  "tag": "result-zz1000-master-market22-v6-direct-residual-p15-20261209-01",
+  "archive_sha256": "12f82fecab9a389f569c65de079943edb5070d1fa4d18ef36c24aee3edb8dd8f",
+  "assets": [
+    "results-zz1000-master-market22-v6-direct-residual-p15-20261209-01.zip"
+  ],
+  "manifest": {
+    "task_id": "zz1000-master-market22-v6-direct-residual-p15-20261209-01",
+    "worker": "desktop-dcm9hbn-attention",
+    "command": [
+      "{python}",
+      "-u",
+      "src/sweep.py",
+      "--sweep-config",
+      "sweep_config.json",
+      "--data-config",
+      "master_market22_zz1000.json",
+      "--env-file",
+      "{env_file}",
+      "--output",
+      "{output_dir}/run",
+      "--fail-fast"
+    ],
+    "source_package_sha256": "acdcc252fddb55ed30a1f108431c88cfe6e05d624890aeb4179771fdf9f25f7a",
+    "exit_code": 0,
+    "started_at": "2026-12-11T03:12:20+00:00",
+    "finished_at": "2026-12-11T10:24:30+00:00",
+    "latest_output_mtime": "2026-12-11T10:24:28+00:00",
+    "files": [
+      {
+        "path": "run/.sweep.lock",
+        "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "size": 1
+      },
+      {
+        "path": "run/best_validation.json",
+        "sha256": "473c26cc7e96da35595be17c9594455242db842177554a284eed55d21e230438",
+        "size": 1937
+      },
+      {
+        "path": "run/data_config.json",
+        "sha256": "02b302bfd5e249b9296df917f112933ca86b281f75e21aaf589f15c1320fb4ce",
+        "size": 3174
+      },
+      {
+        "path": "run/dataset_snapshot.json",
+        "sha256": "198de64714510ece01fed189d76d723cf02d27317ff1101ea4f77d5abde7efd3",
+        "size": 7466
+      },
+      {
+        "path": "run/plan.json",
+        "sha256": "18fd9b177469b571ea947f2af4705541b7c4d0570ff02ac00b9252df23eb358a",
+        "size": 7735
+      },
+      {
+        "path": "run/summary.csv",
+        "sha256": "ce846e742e8286c73f19649b265ccda2452399ac5fe28984cc0b6fb781ab4dcd",
+        "size": 436
+      },
+      {
+        "path": "run/summary.md",
+        "sha256": "93c6f65d3596f8a5658e17e465b38bbb872694fd19681f885dcbfbdccc62c4f4",
+        "size": 412
+      },
+      {
+        "path": "run/sweep.log",
+        "sha256": "3975265a569c1c098be85ae244ee525752d29cd02a0dc52383021e50f637df26",
+        "size": 320024
+      },
+      {
+        "path": "run/trials/0001_lr0.0001_wd0.01_p15_d0.1/attempt_001/best.pt",
+        "sha256": "4d8913c9215132f4c44d257feb1d24208dae12c22ddc8a5cab9991d1a6de101f",
+        "size": 78153
+      },
+      {
+        "path": "run/trials/0001_lr0.0001_wd0.01_p15_d0.1/attempt_001/config.json",
+        "sha256": "517d4f0d3812e307c8da942d977721e55277b07e53db3b7f396957f0705a0753",
+        "size": 9362
+      },
+      {
+        "path": "run/trials/0001_lr0.0001_wd0.01_p15_d0.1/attempt_001/epoch_ic.png",
+        "sha256": "20fb9e473c690c7023731990cde26f2523c1354f98147a43fb7f3c8862a5c672",
+        "size": 87856
+      },
+      {
+        "path": "run/trials/0001_lr0.0001_wd0.01_p15_d0.1/attempt_001/epoch_metrics.csv",
+        "sha256": "4f0614d1d0c54d4c8608ad7567753a80db2152df112effe88adb62cb0028f671",
+        "size": 4133
+      },
+      {
+        "path": "run/trials/0001_lr0.0001_wd0.01_p15_d0.1/attempt_001/full_cumulative_ic_rankic.png",
+        "sha256": "9a2adca27a4d0adebfc2e8af4a1ab543827b33f4fd728838482a1927408294f6",
+        "size": 164354
+      },
+      {
+        "path": "run/trials/0001_lr0.0001_wd0.01_p15_d0.1/attempt_001/history.json",
+        "sha256": "b022805d7a7e03c9d938fe2302a65a93fb5417278b3e5105adf147150bfdfd68",
+        "size": 17795
+      },
+      {
+        "path": "run/trials/0001_lr0.0001_wd0.01_p15_d0.1/attempt_001/metrics.json",
+        "sha256": "0b81e55d58650d91a7b1a5bd8701ad751426913d43864dea9943d1bd24fa61cb",
+        "size": 792
+      },
+      {
+        "path": "run/trials/0001_lr0.0001_wd0.01_p15_d0.1/attempt_001/test_daily_metrics.csv",
+        "sha256": "8d0ee2edf1c2fabdf47ffd693dfbd9edb2c8b4b32bc7aea93b0c9c7cc3ac7470",
+        "size": 22472
+      },
+      {
+        "path": "run/trials/0001_lr0.0001_wd0.01_p15_d0.1/attempt_001/train_daily_metrics.csv",
+        "sha256": "5e1a64a5ec8807b36b21fac0757e16e9d181bfd63cdf5041d35c0b0d3f16480c",
+        "size": 82376
+      },
+      {
+        "path": "run/trials/0001_lr0.0001_wd0.01_p15_d0.1/attempt_001/valid_daily_metrics.csv",
+        "sha256": "3ca6599ec8ed26c8c450c025988306a1f94b9893b573a6e32d11cb04721da3b9",
+        "size": 22220
+      },
+      {
+        "path": "run/trials/0001_lr0.0001_wd0.01_p15_d0.1/state.json",
+        "sha256": "016494f5a3c8465eb910fd4f2ef9b372e7fddf07a6cd5ac34bf17752a179ede3",
+        "size": 60
+      },
+      {
+        "path": "training.log",
+        "sha256": "3ff98da2a7cf296097df0c0d06ba83bed638cb1fa459527f26f2b90cf509769b",
+        "size": 320369
+      }
+    ],
+    "missing_required_patterns": []
+  }
+}
