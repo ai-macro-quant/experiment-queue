@@ -1,8 +1,9 @@
 {
   "task_id": "zz1000-master-market22-v0-v6-policyzero-p15-20261204-220735",
-  "status": "running",
+  "status": "completed",
   "worker": "desktop-dcm9hbn-attention",
-  "claimed_at": "2026-12-08T14:11:57+00:00",
-  "claim_commit": "b8159c4a245b462595e449e26a397674cd35fafa",
-  "updated_at": "2026-12-08T14:12:00+00:00"
+  "exit_code": 0,
+  "missing_required_patterns": [],
+  "result_sha256": "d3f69da7d290cfab8d2709f27839ae9b6dc9d16c3e48ca1e5ed5e304615079d6",
+  "updated_at": "2026-12-11T03:04:11+00:00"
 }
