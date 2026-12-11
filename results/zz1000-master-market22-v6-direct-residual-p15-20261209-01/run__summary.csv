@@ -1,0 +1,2 @@
+﻿trial,learning_rate,weight_decay,patience,seed,dropout,extractor,gate_version,status,directory,best_epoch,epochs_ran,train_ic,train_rank_ic,valid_ic,valid_rank_ic,test_ic,test_rank_ic
+0001_lr0.0001_wd0.01_p15_d0.1,0.0001,0.01,15,42,0.1,master,V6,completed,trials\0001_lr0.0001_wd0.01_p15_d0.1\attempt_001,11,26,0.08771603149406247,0.10640286428623033,0.0393267816397626,0.06908023609614328,0.017871730680976396,0.05821417074727336
